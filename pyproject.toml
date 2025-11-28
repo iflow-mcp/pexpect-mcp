@@ -1,5 +1,5 @@
 [project]
-name = "pexpect-mcp"
+name = "iflow-mcp_pexpect-mcp"
 version = "0.1.0"
 description = "MCP server for remote pexpect session control"
 readme = "README.md"
